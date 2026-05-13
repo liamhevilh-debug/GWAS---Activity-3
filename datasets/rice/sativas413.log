@@ -5,13 +5,13 @@ Options in effect:
   --out datasets/rice/sativas413
   --ped datasets/rice/sativas413.ped
 
-Hostname: DESKTOP-KMQ612S
-Working directory: C:\Users\LENOVO\git\lectures
-Start time: Sat May 09 11:20:20 2026
+Hostname: C0325062AD
+Working directory: C:\Users\Usuario\Desktop\lectures
+Start time: Wed May 13 18:05:37 2026
 
-Random number seed: 1778343620
-32440 MiB RAM detected; reserving 16220 MiB for main workspace.
-Using up to 32 threads (change this with --threads).
+Random number seed: 1778713537
+16053 MiB RAM detected; reserving 8026 MiB for main workspace.
+Using up to 24 threads (change this with --threads).
 --pedmap: 36901 variants in .map file.
 --pedmap: 413 samples present, genotypes extracted to
 datasets/rice/sativas413-temporary.bed.smaj .
@@ -28,4 +28,4 @@ datasets/rice/sativas413-temporary.psam.
 Note: No phenotype data present.
 --export vcf to datasets/rice/sativas413.vcf ... done.
 
-End time: Sat May 09 11:20:21 2026
+End time: Wed May 13 18:05:38 2026
